@@ -1,0 +1,46 @@
+The CoVar Zeitgeist: November, 2026
+===================================
+
+A curated list of the latest research in AI.
+
+`Check out the CoVar website! <https://covar.com/>`_
+
+Featured
+--------
+`The Emergent Symbolic Structure of Artificial Neural Networks <https://arxiv.org/abs/2608.29530>`_
+    This paper demonstrates that neural networks can implicitly represent and utilize symbolic structures similar to those in traditional logic and language, suggesting a bridge between connectionist models and symbolic AI.
+
+`Gaussian Splatting is an Effective Data Generator for 3D Object Detection <https://arxiv.org/abs/2504.16740>`_
+    Reconstructing real driving scenes with Gaussian splatting and inserting 3D objects at physically plausible locations yields training data with exact 3D labels that boosts object detection and shows that random object orientations improved orientation error without changing mAP.
+
+New Models
+----------
+`Infinite-Parameter LLMs: Generating and Adapting Weights from Live Data <https://arxiv.org/abs/2609.18842>`_
+    The paper introduces Infinite-Parameter LLMs, which dynamically generate weights from live interaction data using a hypernetwork, enabling continuous learning and adaptation beyond static pretraining.
+
+`Kimi K2.5: Visual Agentic Intelligence <https://arxiv.org/abs/2602.02276>`_
+    Kimi K2.5 is an open-source multimodal agentic model that combines text and vision for enhanced general intelligence, featuring Agent Swarm for efficient task execution, achieving state-of-the-art results across various domains.
+
+`EmbeddingGemma: Powerful and Lightweight Text Representations <https://arxiv.org/abs/2509.20354>`_
+    EmbeddingGemma, a lightweight 300M parameter text embedding model, outperforms larger models across various benchmarks while maintaining low latency and high throughput, making it ideal for on-device applications.
+
+Scene Representations
+---------------------
+`Foundation-Model-Driven 3D Scene Graphs for Mobile Manipulation <https://arxiv.org/abs/2610.23622>`_
+    This paper integrates FOUND-IT, a geometric and semantic foundation model, into a mobile manipulator for real-time 3D scene graph construction, enhancing object detection, path planning, and grasping tasks.
+
+`NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis <https://arxiv.org/abs/2003.08934>`_
+    NeRF compresses a scene into a neural network, learned from photos with known camera positions, that can be queried at any 3D point for density and view-dependent color, so it can render realistic views from new angles.
+
+`Rendering Synthetic Objects into Legacy Photographs <https://arxiv.org/abs/1912.11565>`_
+    A foundational graphics paper that turned a single real photo into a renderable 3D scene, so synthetic objects could be inserted with matching lighting, shadows and occlusion, the same recipe later used to generate realistic training data.
+
+LLM Reasoning
+-------------
+`Joint Embeddings for Graph Instruction Tuning <https://arxiv.org/abs/2405.20684>`_
+    This paper introduces joint embeddings to integrate graph data into large language models, enhancing their ability to understand and respond to graph-based instructions, outperforming traditional graph-to-text methods.
+
+Neural Network Training
+-----------------------
+`An Empirical Study of Example Forgetting during Deep Neural Network Learning <https://arxiv.org/abs/1812.05159>`_
+    The paper tracks how often individual training examples flip from correctly to incorrectly classified during training, showing that some examples are forgotten repeatedly while others never are, that this pattern carries across architectures, and that a large share of the unforgettable examples can be dropped from the training set without hurting generalization.

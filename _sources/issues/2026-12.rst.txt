@@ -1,0 +1,48 @@
+The CoVar Zeitgeist: December, 2026
+===================================
+
+A curated list of the latest research in AI.
+
+`Check out the CoVar website! <https://covar.com/>`_
+
+Featured
+--------
+`LLMs can natively read & write neural network weights <https://rikiyat.github.io/blog/weight-space-programming/>`_
+    Frontier language models can read and write neural network weights, demonstrating potential for native optimization and interpretability beyond traditional methods, hinting at a shift in how we approach deep learning.
+
+`The Surprising Effectiveness of Deleting Weights in LLM Post-Training <https://arxiv.org/abs/2611.10866>`_
+    Turns out deleting weights is nearly as effective as tweaking them, and results in a much more compact weight matrix delta.
+
+Autonomy
+--------
+`Multi-Agent Hierarchical Reinforcement Learning for PTZ Camera Control and Visual Enhancement <https://www.mdpi.com/2079-9292/14/19/3825>`_
+    Proposes a hierarchical multi-agent reinforcement learning framework that coordinates multiple PTZ cameras using a global planner for target assignment and local agents for camera control, with graph neural networks enabling collaboration to improve target coverage and visual detection confidence.
+
+`Verifiable Hidden Dynamics Play: Generating Agentic RL Environments from Solved Mechanisms <https://arxiv.org/abs/2609.27321>`_
+    VHD-Play generates diverse agentic reinforcement learning environments by first solving mathematical models and then rendering them into executable dynamics, significantly improving agents' performance on complex tasks.
+
+`When to Ask for Help: Uncertainty-Triggered Aerial Refinement for Off-Road Navigation <https://arxiv.org/abs/2611.06702>`_
+    A planner-conditioned method for off-road navigation uses aerial sensing to address ground vehicle limitations by evaluating map uncertainty, requesting targeted UAV measurements when needed, and improving navigation efficiency by 87.7% compared to continuous mapping.
+
+Reinforcement Learning
+----------------------
+`FARL: A Fully Automated Pipeline of RL Interface and Solver Design <https://arxiv.org/abs/2610.15691>`_
+    FARL automates reinforcement learning pipeline design by jointly optimizing observation programs, reward functions, algorithms, and training settings, significantly outperforming existing methods across various complex tasks.
+
+`Self-Distillation Enables Continual Learning <https://arxiv.org/abs/2601.19897>`_
+    Self-Distillation Fine-Tuning (SDFT) allows models to learn new tasks from expert demonstrations while preserving existing knowledge, outperforming supervised fine-tuning and enabling continual learning.
+
+LLM Reasoning
+-------------
+`Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models <https://arxiv.org/abs/2601.18734>`_
+    On-Policy Self-Distillation (OPSD) trains a single large language model as both teacher and student, using privileged reasoning traces to improve its own reasoning capabilities with token-level supervision, outperforming off-policy methods in mathematical reasoning benchmarks.
+
+Adversarial Methods
+-------------------
+`RAUCA: A Novel Physical Adversarial Attack on Vehicle Detectors via Robust and Accurate Camouflage Generation <https://arxiv.org/abs/2402.15853>`_
+    RAUCA introduces Neural Renderer Plus (NRP) and a multi-weather dataset which improve physical adversarial attacks on vehicle detectors by accurately generating camouflaged textures across various conditions.
+
+Theory
+------
+`Alpöge-Claude Proof of Riemann Hypothesis <https://alpo.ge/remark.pdf>`_
+    Levent Alpöge and Anthropic's Claude provided formal proofs of the Riemann Hypothesis and Generalized Riemann Hypothesis for Dirichlet L-functions in Lean. Shorter AI-generated versions were released later.
